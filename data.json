@@ -1,0 +1,252 @@
+[
+  {
+    "question": "Which Norwegian cyborg makes scoring goals look as easy as inserting a coin into an arcade machine?",
+    "options": ["Erling Haaland", "Martin Ødegaard", "Alexander Sørloth", "Joshua King"],
+    "answer": 0
+  },
+  {
+    "question": "The 8-time Ballon d'Or winner nicknamed 'GOAT' who led Argentina to world glory in 2022?",
+    "options": ["Cristiano Ronaldo", "Lionel Messi", "Angel Di Maria", "Gonzalo Higuain"],
+    "answer": 1
+  },
+  {
+    "question": "Which player jumps, spins mid-air, and screams 'SIUUU' whenever he scores?",
+    "options": ["Neymar Jr", "Karim Benzema", "Cristiano Ronaldo", "Bruno Fernandes"],
+    "answer": 2
+  },
+  {
+    "question": "Lightning-fast French forward often joked about looking like Donatello from the Teenage Mutant Ninja Turtles?",
+    "options": ["Kylian Mbappé", "Ousmane Dembélé", "Kingsley Coman", "Marcus Thuram"],
+    "answer": 0
+  },
+  {
+    "question": "Towering Dutch center-back at Liverpool who stays so calm that dribbling past him feels almost impossible?",
+    "options": ["Matthijs de Ligt", "Virgil van Dijk", "Nathan Aké", "Stefan de Vrij"],
+    "answer": 1
+  },
+  {
+    "question": "Curly-haired Egyptian forward crowned 'The Egyptian King' by Liverpool fans?",
+    "options": ["Riyad Mahrez", "Hakim Ziyech", "Mohamed Salah", "Sadio Mané"],
+    "answer": 2
+  },
+  {
+    "question": "Belgian midfielder whose passing accuracy makes it look like he has built-in GPS in his boots?",
+    "options": ["Eden Hazard", "Kevin De Bruyne", "Youri Tielemans", "Axel Witsel"],
+    "answer": 1
+  },
+  {
+    "question": "Which striker believes he is the 'God' of football and played for PSG, Man Utd, and AC Milan?",
+    "options": ["Zlatan Ibrahimović", "Eric Cantona", "Mario Balotelli", "Romelu Lukaku"],
+    "answer": 0
+  },
+  {
+    "question": "Polish goal machine who shocked the world by scoring 5 goals in just 9 minutes!",
+    "options": ["Robert Lewandowski", "Arkadiusz Milik", "Krzysztof Piątek", "Piotr Zieliński"],
+    "answer": 0
+  },
+  {
+    "question": "Bald French legend known for silky ball control and his iconic headbutt on Materazzi?",
+    "options": ["Thierry Henry", "Zinedine Zidane", "Patrick Vieira", "Michel Platini"],
+    "answer": 1
+  },
+  {
+    "question": "Classy Italian midfielder who played with such effortless composure he never seemed to break a sweat?",
+    "options": ["Gennaro Gattuso", "Daniele De Rossi", "Andrea Pirlo", "Marco Verratti"],
+    "answer": 2
+  },
+  {
+    "question": "Buck-toothed Brazilian magician who played with a constant smile and danced past defenders with Samba magic?",
+    "options": ["Ronaldo Nazario", "Ronaldinho", "Rivaldo", "Robinho"],
+    "answer": 1
+  },
+  {
+    "question": "Brazilian winger with insane trickery who gets frequently accused of rolling around too easily on the pitch?",
+    "options": ["Neymar Jr", "Antony", "Richarlison", "Vinícius Júnior"],
+    "answer": 0
+  },
+  {
+    "question": "French forward who used to celebrate goals with Drake's 'Hotline Bling' phone gesture?",
+    "options": ["Olivier Giroud", "Antoine Griezmann", "Karim Benzema", "Christopher Nkunku"],
+    "answer": 1
+  },
+  {
+    "question": "German keeper who redefined the 'Sweeper-Keeper' role by routinely roaming up to the midfield line?",
+    "options": ["Marc-André ter Stegen", "Manuel Neuer", "Bernd Leno", "Kevin Trapp"],
+    "answer": 1
+  },
+  {
+    "question": "England's all-time top scorer who spent years at Tottenham before transferring to Bayern Munich?",
+    "options": ["Wayne Rooney", "Jamie Vardy", "Harry Kane", "Marcus Rashford"],
+    "answer": 2
+  },
+  {
+    "question": "Teenage Barcelona sensation who broke international records at Euro 2024 before even turning 17?",
+    "options": ["Gavi", "Pedri", "Lamine Yamal", "Ansu Fati"],
+    "answer": 2
+  },
+  {
+    "question": "South Korean star & Tottenham captain famous for his signature 'camera snapshot' goal celebration?",
+    "options": ["Park Ji-sung", "Son Heung-min", "Hwang Hee-chan", "Kim Min-jae"],
+    "answer": 1
+  },
+  {
+    "question": "English midfield star at Real Madrid who celebrates by opening his arms wide facing the crowd?",
+    "options": ["Jude Bellingham", "Phil Foden", "Declan Rice", "Bukayo Saka"],
+    "answer": 0
+  },
+  {
+    "question": "Brazilian striker nicknamed 'El Fenomeno' who rocked the famous triangular haircut at the 2002 World Cup?",
+    "options": ["Ronaldo Nazario", "Adriano", "Romario", "Pelé"],
+    "answer": 0
+  },
+  {
+    "question": "Argentine goalkeeper known for penalty saves, mental tricks, and dance moves to rattle penalty takers?",
+    "options": ["Franco Armani", "Emiliano Martínez", "Gerónimo Rulli", "Willy Caballero"],
+    "answer": 1
+  },
+  {
+    "question": "Uruguayan striker who famously bit Giorgio Chiellini's shoulder during the 2014 World Cup?",
+    "options": ["Edinson Cavani", "Diego Forlán", "Luis Suárez", "Darwin Núñez"],
+    "answer": 2
+  },
+  {
+    "question": "Aggressive Spanish defender who collected red cards for fun while regularly scoring 90+ minute headers?",
+    "options": ["Gerard Piqué", "Sergio Ramos", "Carles Puyol", "Nacho Fernández"],
+    "answer": 1
+  },
+  {
+    "question": "Croatian 2018 Ballon d'Or winner master of the 'Trivela' (outside-of-the-boot pass)?",
+    "options": ["Ivan Rakitić", "Luka Modrić", "Mateo Kovačić", "Marcelo Brozović"],
+    "answer": 1
+  },
+  {
+    "question": "Humble French midfielder who covers so much ground it feels like he has three lungs?",
+    "options": ["Paul Pogba", "N'Golo Kanté", "Aurélien Tchouaméni", "Eduardo Camavinga"],
+    "answer": 1
+  },
+  {
+    "question": "Manchester United forward known for pointing to his temple during his goal celebration?",
+    "options": ["Jadon Sancho", "Marcus Rashford", "Mason Mount", "Anthony Martial"],
+    "answer": 1
+  },
+  {
+    "question": "Real Madrid's Brazilian No. 7 who loves dancing near the corner flag after scoring?",
+    "options": ["Rodrygo", "Vinícius Júnior", "Raphinha", "Gabriel Martinelli"],
+    "answer": 1
+  },
+  {
+    "question": "Argentine legend who scored the infamous 'Hand of God' goal against England in 1986?",
+    "options": ["Mario Kempes", "Diego Maradona", "Gabriel Batistuta", "Juan Román Riquelme"],
+    "answer": 1
+  },
+  {
+    "question": "Welsh winger whose career priority list famously read: 'Wales. Golf. Madrid. In that order'?",
+    "options": ["Aaron Ramsey", "Gareth Bale", "Daniel James", "Joe Allen"],
+    "answer": 1
+  },
+  {
+    "question": "Tall Belgian shot-stopper who put on a brick-wall performance in the 2022 UCL Final for Real Madrid?",
+    "options": ["Simon Mignolet", "Thibaut Courtois", "Koen Casteels", "Matz Sels"],
+    "answer": 1
+  },
+  {
+    "question": "Former Barcelona defender, ex-partner of pop star Shakira, and founder of the Kings League?",
+    "options": ["Jordi Alba", "Gerard Piqué", "Marc Bartra", "Cesc Fàbregas"],
+    "answer": 1
+  },
+  {
+    "question": "Charismatic French striker who scored a Puskás-winning scorpion kick goal while playing for Arsenal?",
+    "options": ["Olivier Giroud", "Karim Benzema", "Alexandre Lacazette", "Wissam Ben Yedder"],
+    "answer": 0
+  },
+  {
+    "question": "English icon famous for his deadly bending free-kicks and ever-changing iconic hairstyles?",
+    "options": ["Steven Gerrard", "Frank Lampard", "David Beckham", "Paul Scholes"],
+    "answer": 2
+  },
+  {
+    "question": "Italian striker who revealed a shirt reading 'Why Always Me?' after scoring against Manchester City?",
+    "options": ["Ciro Immobile", "Mario Balotelli", "Andrea Belotti", "Moise Kean"],
+    "answer": 1
+  },
+  {
+    "question": "Legendary Portuguese manager who self-proclaimed himself as 'The Special One'?",
+    "options": ["Pep Guardiola", "Carlo Ancelotti", "José Mourinho", "Jürgen Klopp"],
+    "answer": 2
+  },
+  {
+    "question": "Diminutive Spanish playmaker who scored Spain's 2010 World Cup winning goal in extra time?",
+    "options": ["Xavi Hernández", "Andrés Iniesta", "Sergio Busquets", "Cesc Fàbregas"],
+    "answer": 1
+  },
+  {
+    "question": "Handsome Brazilian playmaker who won the 2007 Ballon d'Or right before the Messi-Ronaldo era began?",
+    "options": ["Kaká", "Pato", "Adriano", "Robinho"],
+    "answer": 0
+  },
+  {
+    "question": "Liverpool right-back known for his quarterback-like crossing ability and set-piece mastery?",
+    "options": ["Reece James", "Kyle Walker", "Trent Alexander-Arnold", "Kieran Trippier"],
+    "answer": 2
+  },
+  {
+    "question": "Arsenal's No. 14 legendary striker who has a bronze statue standing outside the Emirates Stadium?",
+    "options": ["Thierry Henry", "Nicolas Anelka", "Robert Pires", "Sylvain Wiltord"],
+    "answer": 0
+  },
+  {
+    "question": "Bayern Munich veteran who uniquely describes his own position as 'Raumdeuter' (Space Interpreter)?",
+    "options": ["Mario Götze", "Thomas Müller", "Toni Kroos", "Leroy Sané"],
+    "answer": 1
+  },
+  {
+    "question": "Dutch winger where everyone knew he'd cut inside on his left foot, but nobody could stop it anyway?",
+    "options": ["Robin van Persie", "Arjen Robben", "Wesley Sneijder", "Memphis Depay"],
+    "answer": 1
+  },
+  {
+    "question": "Powerhouse Ivorian midfielder who drove Manchester City's midfield during their early title-winning era?",
+    "options": ["Michael Essien", "Yaya Touré", "Alex Song", "Cheick Tioté"],
+    "answer": 1
+  },
+  {
+    "question": "Colombian star who won Goal of the Tournament at the 2014 World Cup with a chest-and-volley beauty?",
+    "options": ["Radamel Falcao", "James Rodríguez", "Juan Cuadrado", "Luis Díaz"],
+    "answer": 1
+  },
+  {
+    "question": "Silky Manchester City playmaker proudly nicknamed the 'Stockport Iniesta' by local fans?",
+    "options": ["Phil Foden", "Jack Grealish", "James Maddison", "Cole Palmer"],
+    "answer": 0
+  },
+  {
+    "question": "Argentine forward nicknamed 'El Toro' who captains Inter Milan's frontline?",
+    "options": ["Julian Alvarez", "Paulo Dybala", "Lautaro Martínez", "Joaquín Correa"],
+    "answer": 2
+  },
+  {
+    "question": "Mask-wearing Nigerian goal scorer who led Napoli to their historic Serie A title win?",
+    "options": ["Victor Osimhen", "Samuel Chukwueze", "Ademola Lookman", "Alex Iwobi"],
+    "answer": 0
+  },
+  {
+    "question": "South Korean tactician who transformed the energy and fanbase of the Indonesian National Team?",
+    "options": ["Park Hang-seo", "Shin Tae-yong", "Kim Pan-gon", "Choi Kang-hee"],
+    "answer": 1
+  },
+  {
+    "question": "Imposing Serie A center-back representing Indonesia, lovingly nicknamed 'Jayadi / Bang Jay'?",
+    "options": ["Justin Hubner", "Jordi Amat", "Jay Idzes", "Nathan Tjoe-A-On"],
+    "answer": 2
+  },
+  {
+    "question": "Brazilian icon who scored over 1,000 career goals and won 3 FIFA World Cups, known as 'O Rei'?",
+    "options": ["Pelé", "Garrincha", "Zico", "Socrates"],
+    "answer": 0
+  },
+  {
+    "question": "Long-haired Uruguayan striker nicknamed 'El Matador' who led lines for Napoli, PSG, and Man Utd?",
+    "options": ["Diego Forlán", "Edinson Cavani", "Christian Stuani", "Maximiliano Gómez"],
+    "answer": 1
+  }
+]

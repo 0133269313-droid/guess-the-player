@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Guess the Player - Football Quiz</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="quiz-container">
+    <!-- Start Screen -->
+    <div id="start-screen" class="card">
+      <h1>⚽ Guess the Player ⚽</h1>
+      <p class="subtitle">Identify 50 footballers through quirky & funny clues!</p>
+      <div class="rules-box">
+        <p>⏱️ Time per question: <strong>20 Seconds</strong></p>
+        <p>✅ Correct: <strong>+100 Points</strong></p>
+        <p>❌ Incorrect: <strong>0 Points (No Penalty)</strong></p>
+      </div>
+      <button id="start-btn" class="btn">Start Challenge (50 Questions)</button>
+    </div>
+
+    <!-- Quiz Screen -->
+    <div id="quiz-screen" class="card hidden">
+      <div class="header-info">
+        <div class="timer">⏳ <span id="time-left">20</span>s</div>
+        <div class="score">Score: <span id="current-score">0</span></div>
+      </div>
+      
+      <div id="question-number" class="question-num">Question 1 of 50</div>
+      <h2 id="question-text">Question text goes here...</h2>
+      
+      <div id="options-container" class="options-grid">
+        <!-- Answer options injected via JavaScript -->
+      </div>
+    </div>
+
+    <!-- Result Screen -->
+    <div id="result-screen" class="card hidden">
+      <h1>🏆 Final Results 🏆</h1>
+      
+      <div class="result-box">
+        <div id="correct-stats" class="correct-highlight">Correct 0 out of 50</div>
+        <p>Total Score:</p>
+        <div id="final-score" class="big-score">0</div>
+      </div>
+
+      <p id="result-message" class="message-text">Evaluation message...</p>
+      <button id="restart-btn" class="btn">Play Again</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
